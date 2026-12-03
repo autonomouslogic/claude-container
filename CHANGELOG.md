@@ -1,5 +1,9 @@
 Claude Container Changelog
 
+## <small>1.0.58 (2026-12-03)</small>
+
+* chore(deps): update dependency @anthropic-ai/claude-code to v2.1.335 (#64) ([a366016](https://github.com/autonomouslogic/claude-container/commit/a366016)), closes [#64](https://github.com/autonomouslogic/claude-container/issues/64)
+
 ## <small>1.0.57 (2026-12-02)</small>
 
 * chore(deps): update dependency @anthropic-ai/claude-code to v2.1.334 (#63) ([91d1b9b](https://github.com/autonomouslogic/claude-container/commit/91d1b9b)), closes [#63](https://github.com/autonomouslogic/claude-container/issues/63)
