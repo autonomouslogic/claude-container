@@ -1,4 +1,4 @@
-FROM autonomouslogic/base-image:1.5.1
+FROM autonomouslogic/base-image:1.6.2
 
 LABEL maintainer="Kenneth Jørgensen <kenneth@autonomouslogic.com>" \
       name="claude-container" \
