@@ -1,5 +1,9 @@
 Claude Container Changelog
 
+## <small>1.0.62 (2026-12-08)</small>
+
+* chore(deps): update autonomouslogic/base-image docker tag to v1.6.3 (#68) ([d977e9a](https://github.com/autonomouslogic/claude-container/commit/d977e9a)), closes [#68](https://github.com/autonomouslogic/claude-container/issues/68)
+
 ## <small>1.0.61 (2026-12-07)</small>
 
 * chore(deps): update autonomouslogic/base-image docker tag to v1.6.2 (#67) ([8206317](https://github.com/autonomouslogic/claude-container/commit/8206317)), closes [#67](https://github.com/autonomouslogic/claude-container/issues/67)
